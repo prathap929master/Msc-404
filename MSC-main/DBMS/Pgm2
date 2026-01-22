@@ -1,0 +1,14 @@
+Program2: Using DML Commands
+1.	Insert at least 10 records in tables’ supplier, part and supplies.
+2.	Show the contents in tables’ supplier, part and supplies.
+3.	Find the name and city of all suppliers.
+4.	Find the name and phone number of all suppliers who stay in ‘Delhi’.
+5.	Find all distinct branches of suppliers.
+6.	Delete all records of suppliers whose city starts with capital B. 
+7.	Find the supplier names which have ‘lk’ in any position.
+8.	Find the supplier name where ‘R’ is in the second position. 
+9.	Find the name of supplier whose name starts with ‘V’ and ends with ‘A’. 
+10.	Change the city of all suppliers to ‘BOMBAY’. 
+11.	Change the city of supplier ‘Vandana’ to ‘Delhi’.
+12.	Delete the record of the supplier whose SID is 204001. 
+13.	Delete all records of supplier table. 

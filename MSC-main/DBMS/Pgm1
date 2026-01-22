@@ -1,0 +1,12 @@
+Program 1: Using DDL Commands
+1.	Create the following tables:
+•  Supplier: with SID as the primary key, Sname, branch with a default value of 'B01', city restricted to the values 'Banglore', 'Madras', or 'Bombay', ‘Delhi’ and phone.
+•  Part: with PID as the primary key, Pname, color, and price.
+•  Supplies: with SID and PID as foreign keys referencing the Supplier and Part tables respectively, along with qty and date_supplied.
+2.	 Add a new attribute state in Supplier table.
+3.	 Remove attribute city from Supplier table.
+4.	 Modify the data type of phone attribute.
+5.	 Change the name of the attribute city to address
+6.	 Change a table's name, Supplier to Sup.
+7.	 Use truncate to delete the contents of supplies table.
+8.	Remove the part table from database.
