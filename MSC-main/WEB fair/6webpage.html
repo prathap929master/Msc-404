@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+</head>
+
+<body>
+
+<!-- Header -->
+<iframe srcdoc="
+<h1 style='text-align:center; background:#232f3e; color:white; padding:15px;'>
+ONLINE BOOK STORE
+</h1>
+" width="100%" height="100" frameborder="0"></iframe>
+
+<!-- Main Layout -->
+<table width="100%" height="500" border="0">
+<tr>
+
+<!-- Menu -->
+<td width="20%" valign="top" bgcolor="#f2f2f2">
+<h3>Menu</h3>
+<ul>
+<li><a href='#' onclick='home()'>Home</a></li>
+<li><a href='#' onclick='register()'>Register / Login</a></li>
+<li><a href='#' onclick='profile()'>User Profile</a></li>
+<li><a href='#' onclick='catalog()'>Books Catalog</a></li>
+<li><a href='#' onclick='cart()'>Shopping Cart</a></li>
+<li><a href='#' onclick='payment()'>Payment</a></li>
+<li><a href='#' onclick='order()'>Order Confirmation</a></li>
+</ul>
+</td>
+
+<!-- Content Frame -->
+<td width="80%">
+<iframe id="content" width="100%" height="500" frameborder="0"></iframe>
+</td>
+
+</tr>
+</table>
+
+<script>
+function home(){
+document.getElementById("content").srcdoc = `
+<h2>Welcome to Online Book Store</h2>
+<p>Buy books online at best prices like Amazon.</p>`;
+}
+
+function register(){
+document.getElementById("content").srcdoc = `
+<h2>Registration / Login</h2>
+<form>
+Name: <input type='text'><br><br>
+Email: <input type='email'><br><br>
+Password: <input type='password'><br><br>
+<input type='submit' value='Submit'>
+</form>`;
+}
+
+function profile(){
+document.getElementById("content").srcdoc = `
+<h2>User Profile</h2>
+<p>Name: User</p>
+<p>Email: user@gmail.com</p>`;
+}
+
+function catalog(){
+document.getElementById("content").srcdoc = `
+<h2>Books Catalog</h2>
+<ul>
+<li>Python Programming</li>
+<li>Java Programming</li>
+<li>Web Development</li>
+<li>Data Structures</li>
+</ul>`;
+}
+
+function cart(){
+document.getElementById("content").srcdoc = `
+<h2>Shopping Cart</h2>
+<p>Your selected books are added to the cart.</p>`;
+}
+
+function payment(){
+document.getElementById("content").srcdoc = `
+<h2>Payment by Credit Card</h2>
+<form>
+Card Number: <input type='text'><br><br>
+Expiry Date: <input type='text'><br><br>
+CVV: <input type='password'><br><br>
+<input type='submit' value='Pay Now'>
+</form>`;
+}
+
+function order(){
+document.getElementById("content").srcdoc = `
+<h2>Order Confirmation</h2>
+<p>Your order has been placed successfully.</p>`;
+}
+
+home(); // load home page by default
+</script>
+
+</body>
+</html>
